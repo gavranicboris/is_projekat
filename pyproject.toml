@@ -1,0 +1,12 @@
+[project]
+name = "is-projekat"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "openai>=2.44.0",
+    "python-dotenv>=1.2.2",
+    "tabulate>=0.10.0",
+    "tqdm>=4.68.3",
+]
